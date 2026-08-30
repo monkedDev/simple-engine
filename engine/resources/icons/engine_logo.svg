@@ -1,0 +1,19 @@
+<!-- Engine Framework Logo -->
+<!-- Minimalist geometric mark: stylized letter 'E' in a rounded square -->
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with rounded corners -->
+  <rect x="0" y="0" width="512" height="512" rx="48" fill="#0d0d0e"/>
+  
+  <!-- Stylized 'E' geometric mark -->
+  <!-- Top bar -->
+  <rect x="128" y="128" width="256" height="48" rx="12" fill="#3b82f6"/>
+  
+  <!-- Middle bar -->
+  <rect x="128" y="232" width="192" height="48" rx="12" fill="#3b82f6"/>
+  
+  <!-- Bottom bar -->
+  <rect x="128" y="336" width="256" height="48" rx="12" fill="#3b82f6"/>
+  
+  <!-- Vertical spine -->
+  <rect x="128" y="128" width="48" height="256" rx="12" fill="#3b82f6"/>
+</svg>
