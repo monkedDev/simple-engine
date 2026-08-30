@@ -16,11 +16,13 @@
 
 ---
 
+![Demo](assets/screenshot.png)
+
 ## Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/monkedDev/simple-app.git
+git clone https://github.com/monkedDev/simple-engine.git
 cd simple-app
 
 # Install dependencies
